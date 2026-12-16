@@ -158,3 +158,26 @@ int main()
  }while(choice!=5);
  return 0;
 }
+
+
+OUTPUT:
+===== STUDENT RESULT MANAGEMENT =====
+1. Add Student
+2. Display Students
+3. Search Student
+4. Display Topper
+5. Exit
+Enter your choice: 1
+Enter Register Number: 101
+Enter Student Name: Arun
+Enter marks for 5 subjects:
+Subject 1: 85
+Subject 2: 90
+Subject 3: 78
+Subject 4: 88
+Subject 5: 92
+Student record added successfully.
+---------------------------------------------------------
+Reg.No  Name  Total  Average  Grade
+---------------------------------------------------------
+101     Arun   433    86.60    B
