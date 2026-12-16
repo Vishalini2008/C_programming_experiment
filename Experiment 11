@@ -1,3 +1,5 @@
+PROGRAM:
+
 #include <stdio.h>
 #define MAX 50
 #define SUBJECTS 5
@@ -161,6 +163,7 @@ int main()
 
 
 OUTPUT:
+
 ===== STUDENT RESULT MANAGEMENT =====
 1. Add Student
 2. Display Students
